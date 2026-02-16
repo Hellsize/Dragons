@@ -1,0 +1,349 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 55;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		7962842E2F4075440079BCA6 /* main.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7962842D2F4075440079BCA6 /* main.swift */; };
+		7962843A2F432BF30079BCA6 /* Item.swift in Sources */ = {isa = PBXBuildFile; fileRef = 796284392F432BF30079BCA6 /* Item.swift */; };
+		7962843C2F432C010079BCA6 /* Player.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7962843B2F432C010079BCA6 /* Player.swift */; };
+		7962843E2F432C100079BCA6 /* Direction.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7962843D2F432C100079BCA6 /* Direction.swift */; };
+		796284402F432C1A0079BCA6 /* Room.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7962843F2F432C1A0079BCA6 /* Room.swift */; };
+		796284422F432C290079BCA6 /* GameState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 796284412F432C290079BCA6 /* GameState.swift */; };
+		796284442F432C700079BCA6 /* MazeGenerator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 796284432F432C700079BCA6 /* MazeGenerator.swift */; };
+		796284462F432C940079BCA6 /* GameViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 796284452F432C940079BCA6 /* GameViewModel.swift */; };
+		796284482F432CC10079BCA6 /* ConsoleView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 796284472F432CC10079BCA6 /* ConsoleView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		796284282F4075440079BCA6 /* CopyFiles */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = /usr/share/man/man1/;
+			dstSubfolderSpec = 0;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 1;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		7962842A2F4075440079BCA6 /* Dragons */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = Dragons; sourceTree = BUILT_PRODUCTS_DIR; };
+		7962842D2F4075440079BCA6 /* main.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = main.swift; sourceTree = "<group>"; };
+		796284392F432BF30079BCA6 /* Item.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Item.swift; sourceTree = "<group>"; };
+		7962843B2F432C010079BCA6 /* Player.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Player.swift; sourceTree = "<group>"; };
+		7962843D2F432C100079BCA6 /* Direction.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Direction.swift; sourceTree = "<group>"; };
+		7962843F2F432C1A0079BCA6 /* Room.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Room.swift; sourceTree = "<group>"; };
+		796284412F432C290079BCA6 /* GameState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameState.swift; sourceTree = "<group>"; };
+		796284432F432C700079BCA6 /* MazeGenerator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MazeGenerator.swift; sourceTree = "<group>"; };
+		796284452F432C940079BCA6 /* GameViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameViewModel.swift; sourceTree = "<group>"; };
+		796284472F432CC10079BCA6 /* ConsoleView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConsoleView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		796284272F4075440079BCA6 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		796284212F4075440079BCA6 = {
+			isa = PBXGroup;
+			children = (
+				796284382F432B5C0079BCA6 /* ViewModel */,
+				796284372F432B560079BCA6 /* Services */,
+				796284362F432B4F0079BCA6 /* Views */,
+				796284352F432B490079BCA6 /* Models */,
+				7962842C2F4075440079BCA6 /* App */,
+				7962842B2F4075440079BCA6 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		7962842B2F4075440079BCA6 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				7962842A2F4075440079BCA6 /* Dragons */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		7962842C2F4075440079BCA6 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				7962842D2F4075440079BCA6 /* main.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		796284352F432B490079BCA6 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				796284392F432BF30079BCA6 /* Item.swift */,
+				7962843B2F432C010079BCA6 /* Player.swift */,
+				7962843D2F432C100079BCA6 /* Direction.swift */,
+				7962843F2F432C1A0079BCA6 /* Room.swift */,
+				796284412F432C290079BCA6 /* GameState.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		796284362F432B4F0079BCA6 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				796284472F432CC10079BCA6 /* ConsoleView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		796284372F432B560079BCA6 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				796284432F432C700079BCA6 /* MazeGenerator.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		796284382F432B5C0079BCA6 /* ViewModel */ = {
+			isa = PBXGroup;
+			children = (
+				796284452F432C940079BCA6 /* GameViewModel.swift */,
+			);
+			path = ViewModel;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		796284292F4075440079BCA6 /* Dragons */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 796284312F4075440079BCA6 /* Build configuration list for PBXNativeTarget "Dragons" */;
+			buildPhases = (
+				796284262F4075440079BCA6 /* Sources */,
+				796284272F4075440079BCA6 /* Frameworks */,
+				796284282F4075440079BCA6 /* CopyFiles */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Dragons;
+			productName = Dragons;
+			productReference = 7962842A2F4075440079BCA6 /* Dragons */;
+			productType = "com.apple.product-type.tool";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		796284222F4075440079BCA6 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1340;
+				LastUpgradeCheck = 1340;
+				TargetAttributes = {
+					796284292F4075440079BCA6 = {
+						CreatedOnToolsVersion = 13.4;
+					};
+				};
+			};
+			buildConfigurationList = 796284252F4075440079BCA6 /* Build configuration list for PBXProject "Dragons" */;
+			compatibilityVersion = "Xcode 13.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 796284212F4075440079BCA6;
+			productRefGroup = 7962842B2F4075440079BCA6 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				796284292F4075440079BCA6 /* Dragons */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		796284262F4075440079BCA6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7962843A2F432BF30079BCA6 /* Item.swift in Sources */,
+				7962843C2F432C010079BCA6 /* Player.swift in Sources */,
+				796284442F432C700079BCA6 /* MazeGenerator.swift in Sources */,
+				7962842E2F4075440079BCA6 /* main.swift in Sources */,
+				796284482F432CC10079BCA6 /* ConsoleView.swift in Sources */,
+				796284462F432C940079BCA6 /* GameViewModel.swift in Sources */,
+				796284422F432C290079BCA6 /* GameState.swift in Sources */,
+				7962843E2F432C100079BCA6 /* Direction.swift in Sources */,
+				796284402F432C1A0079BCA6 /* Room.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		7962842F2F4075440079BCA6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++17";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 12.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		796284302F4075440079BCA6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++17";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 12.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+			};
+			name = Release;
+		};
+		796284322F4075440079BCA6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		796284332F4075440079BCA6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		796284252F4075440079BCA6 /* Build configuration list for PBXProject "Dragons" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7962842F2F4075440079BCA6 /* Debug */,
+				796284302F4075440079BCA6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		796284312F4075440079BCA6 /* Build configuration list for PBXNativeTarget "Dragons" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				796284322F4075440079BCA6 /* Debug */,
+				796284332F4075440079BCA6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 796284222F4075440079BCA6 /* Project object */;
+}
